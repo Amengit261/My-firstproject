@@ -1,0 +1,49 @@
+body{
+    
+    background-repeat:repeat-x ;
+   background-position: top;
+    background-image :url('back.jpg')
+    
+
+    
+}
+form{
+    background-color: rgb(177, 189, 189);
+    margin-left:800px;
+    margin-right: 100px;
+    margin-bottom: 800px;
+    margin-top: auto;
+    padding-left:40px;
+    border-style: outset;
+    opacity: 0.5;
+    height: 300px; 
+}
+
+button{
+    background-color: blue;
+    color: white;
+    box-sizing: border-box;
+    width: 300px;
+    height: 30px;
+    align-items: center;
+    }
+.input-box{
+width: 300px;
+height:0px;
+}
+.input-box{
+width: 300px;
+height:30px;
+}
+
+h1{
+    color: white;
+    margin-left: 10px;
+    }
+p{
+    color: white;
+    margin-left: 10px;
+    font-size: large;
+    font-weight: bold;
+
+}
